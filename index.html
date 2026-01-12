@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Razaul Karim Abdullah — Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Md Razaul Karim Abdullah — Competitive Programmer & Frontend Developer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <div class="logo" id="logoLetter">A</div>
+        <div class="brand-text">
+          <div class="brand-name" id="nameTop">Md Razaul Karim Abdullah</div>
+          <div class="brand-role" id="roleTop">CSE Student | Competitive Programmer | Frontend Developer</div>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a class="navlink" href="#achievements">Achievements</a>
+        <a class="navlink" href="#work">Work</a>
+        <a class="navlink" href="#skills">Skills</a>
+        <a class="navlink" href="#education">Education</a>
+        <a class="navlink" href="#contact">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <button class="hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+        <a class="btn ghost" id="resumeBtn" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <a class="btn primary" href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="container mobile-menu" style="display:none;">
+      <div class="card pad mobile-menu-inner">
+        <a class="navlink" href="#achievements">Achievements</a>
+        <a class="navlink" href="#work">Work</a>
+        <a class="navlink" href="#skills">Skills</a>
+        <a class="navlink" href="#education">Education</a>
+        <a class="navlink" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="container hero reveal">
+      <div class="hero-grid">
+        <div>
+          <div class="badge">
+            <span class="dot"></span>
+            <span id="statusText">Seeking Internship</span>
+          </div>
+
+          <h1 class="h1">
+            <span id="nameHero">Md Razaul Karim Abdullah</span>
+            <span class="subrole" id="roleHero">CSE Student | Competitive Programmer | Frontend Developer</span>
+          </h1>
+
+          <p class="lead" id="tagline">
+            3rd-year CSE student at BAIUST. Solved 500+ problems across Codeforces and other OJs, participated in ICPC
+            Dhaka Regional (2024, 2025), and build responsive frontend apps with React and Tailwind.
+          </p>
+          <div class="about-photo-wrap">
+            <img class="about-photo" src="Md Razaul Karim Abdullah.jpg" alt="Md Razaul Karim Abdullah">
+          </div>
+
+          <div class="btnrow">
+            <a class="btn" id="cfLink" href="https://codeforces.com/profile/Abdullah1008" target="_blank"
+              rel="noreferrer">
+              Codeforces ↗
+            </a>
+            <a class="btn" id="ghLink" href="https://github.com/Abdullah-Razaul" target="_blank" rel="noreferrer">
+              GitHub ↗
+            </a>
+            <a class="btn" id="liLink" href="#" target="_blank" rel="noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="highlights">
+            <div class="mini">
+              <strong>Competitive Programming</strong>
+              <span>500+ solved problems • contest experience • strong DSA mindset</span>
+            </div>
+            <div class="mini">
+              <strong>ICPC Experience</strong>
+              <span>ICPC Dhaka Regional participant (2024, 2025)</span>
+            </div>
+            <div class="mini">
+              <strong>Frontend</strong>
+              <span>HTML • CSS • JavaScript • Tailwind • React</span>
+            </div>
+          </div>
+
+          <div class="meta">
+            <span>🎓 <span id="uniText">BAIUST (CSE), 3rd Year</span></span>
+            <a id="emailLink" href="mailto:yourmail@gmail.com">✉️ <span id="emailText">yourmail@gmail.com</span></a>
+            <a id="phoneLink" href="tel:+8801XXXXXXXXX">📞 <span id="phoneText">+880 1XXXXXXXXX</span></a>
+          </div>
+        </div>
+
+        <aside class="card profile reveal">
+          <div class="imgwrap">
+            <img id="profilePhoto" alt="Profile photo" src="Md Razaul Karim Abdullah.jpg">
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="container section" id="achievements">
+      <div class="reveal">
+        <h2>Achievements</h2>
+        <p class="subtitle">Highlights of my competitive programming and contest journey.</p>
+
+        <!-- Achievements FIRST -->
+        <div class="card pad">
+          <h3 class="h3">Competitive Programming</h3>
+          <div id="achievementsList" class="achievements-grid"></div>
+        </div>
+
+        <!-- About AFTER achievements -->
+        <div class="card pad" style="margin-top: 24px;">
+          <h3 class="h3">About Me</h3>
+          <div class="about" id="aboutBox"></div>
+
+          <div class="note">
+            <div class="note-title">Positioning</div>
+            <div class="note-text">
+              I’m highly passionate about Competitive Programming. My hackathon skill is not my main focus,
+              but I’ve won a BAIUST hackathon in my first year and I’m continuously improving through project work.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="container section" id="work">
+      <div class="reveal">
+        <h2>Selected Work</h2>
+        <p class="subtitle">Projects that demonstrate my frontend skills and problem-solving mindset.</p>
+
+        <div class="controls">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="projects">Projects</button>
+            <button class="tab" data-tab="experience">Experience</button>
+          </div>
+
+          <div class="search">
+            <span class="icon">🔎</span>
+            <input id="projectSearch" type="text" placeholder="Search projects, tags…" />
+          </div>
+        </div>
+
+        <div id="tab-projects" class="grid projects"></div>
+        <div id="tab-experience" class="grid" style="display:none; margin-top:18px;"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="container section" id="skills">
+      <div class="reveal">
+        <h2>Skills</h2>
+        <p class="subtitle">My strongest areas: Competitive Programming + Frontend development.</p>
+
+        <div class="grid two">
+          <div class="card pad">
+            <h3 class="h3">Core</h3>
+            <div class="skillwrap" id="skillsPrimary"></div>
+          </div>
+          <div class="card pad">
+            <h3 class="h3">Tools & Tech</h3>
+            <div class="skillwrap" id="skillsTools"></div>
+          </div>
+        </div>
+
+        <div class="grid three" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="container section" id="education">
+      <div class="reveal">
+        <h2>Education</h2>
+        <p class="subtitle">Academic background.</p>
+        <div class="grid two" id="educationList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container section" id="contact">
+      <div class="reveal">
+        <h2>Contact</h2>
+        <p class="subtitle">Feel free to reach out for internship opportunities or collaborations.</p>
+
+        <div class="grid contact-grid">
+          <!-- LEFT: Contact Details -->
+          <div class="card pad">
+            <h3 class="h3">Contact details</h3>
+
+            <div class="contact-cards">
+              <a class="card pad contact-card" id="contactEmailCard" href="mailto:yourmail@gmail.com">
+                <div class="iconbox">✉️</div>
+                <div>
+                  <div class="bold">Email</div>
+                  <div class="muted" id="contactEmailText">yourmail@gmail.com</div>
+                </div>
+              </a>
+
+              <a class="card pad contact-card" id="contactPhoneCard" href="tel:+8801XXXXXXXXX">
+                <div class="iconbox">📞</div>
+                <div>
+                  <div class="bold">Phone</div>
+                  <div class="muted" id="contactPhoneText">+880 1XXXXXXXXX</div>
+                </div>
+              </a>
+
+              <div class="card pad contact-card">
+                <div class="iconbox">🏫</div>
+                <div>
+                  <div class="bold">University</div>
+                  <div class="muted">BAIUST — BSc in CSE (3rd Year)</div>
+                </div>
+              </div>
+
+              <div class="btnrow">
+                <a class="btn" id="cfLink2" href="https://codeforces.com/profile/Abdullah1008" target="_blank"
+                  rel="noreferrer">
+                  Codeforces ↗
+                </a>
+                <a class="btn" id="ghLink2" href="https://github.com/Abdullah-Razaul" target="_blank" rel="noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Send Message -->
+          <div class="card pad">
+            <h3 class="h3">Send a message</h3>
+            <p class="muted">
+              Clicking <b>Send Message</b> will open your email app with everything pre-filled.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-grid">
+                <label>
+                  Your Name
+                  <input name="name" placeholder="e.g., John Doe" required />
+                </label>
+
+                <label>
+                  Your Email
+                  <input name="fromEmail" type="email" placeholder="e.g., john@email.com" required />
+                </label>
+              </div>
+
+              <label>
+                Subject
+                <input name="subject" placeholder="Portfolio / Internship Inquiry" />
+              </label>
+
+              <label>
+                Message
+                <textarea name="message" placeholder="Write your message..." required></textarea>
+              </label>
+
+              <button class="btn primary" type="submit">Send Message →</button>
+              <div class="muted small" id="formHint"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="container foot">
+        <div>© <span id="year"></span> <span id="nameFoot">Md Razaul Karim Abdullah</span>. All rights reserved.</div>
+        <div class="foot-actions">
+          <a class="btn" href="#top">Back to top</a>
+          <a class="btn primary" id="resumeBtn2" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
